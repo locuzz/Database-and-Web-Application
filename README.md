@@ -1,0 +1,1 @@
+The Barber Booking System's ERD manages appointments, services, customers, and barbers effectively. Customers can have multiple appointments (Many-to-Many), while barbers handle appointments efficiently (One-to-Many). Services connect to Appointments, ensuring seamless scheduling (One-to-Many). 
